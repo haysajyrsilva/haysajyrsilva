@@ -10,6 +10,7 @@
 - :octocat: I have another github account that I lost the login but you can see my past [here](https://github.com/HaysaRodrigues)
 - 🔗 [Here](https://www.linkedin.com/in/haysarodrigues/) you can find me on LinkedIn
 - 🔗 I also write somethings on medium, you can find it [here](https://medium.com/@haysarodrigues).
+- 💙 I like to study solving problems in [Coderbyte](https://coderbyte.com/profile/Haysa)
 
 <br>
 

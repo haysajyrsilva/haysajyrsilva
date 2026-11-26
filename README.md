@@ -6,7 +6,6 @@
 
 - 🌱 I’m currently learning **[System Design](https://blog.bytebytego.com/p/free-system-design-pdf-158-pages)**
 - 💻 I also like to study complexity and software engineering. I like to share the links [in this repository](https://github.com/haysajyrsilva/estudos-sobre-software-engineering).
-- 💬 Ask me about **Quality, Refactoring, Node.js, React...or anything [here](https://github.com/haysajyrsilva/haysajyrsilva/issues)**
 - :octocat: I have another github account that I lost the login but you can see my past [here](https://github.com/HaysaRodrigues)
 - 🔗 [Here](https://www.linkedin.com/in/haysarodrigues/) you can find me on LinkedIn
 - 🔗 I also write somethings on medium, you can find it [here](https://medium.com/@haysarodrigues).
